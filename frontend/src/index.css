@@ -1,0 +1,327 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* ── Ledger (default light) ──────────────────────────────────── */
+  :root {
+    --background: 214 22% 93%;
+    --foreground: 215 32% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 215 32% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 32% 11%;
+    --primary: 168 68% 28%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 214 18% 88%;
+    --secondary-foreground: 215 20% 28%;
+    --muted: 214 16% 90%;
+    --muted-foreground: 215 12% 46%;
+    --accent: 168 40% 92%;
+    --accent-foreground: 168 68% 24%;
+    --destructive: 4 72% 52%;
+    --destructive-foreground: 0 0% 100%;
+    --credit: 152 48% 34%;
+    --credit-foreground: 0 0% 100%;
+    --debt: 4 65% 52%;
+    --debt-foreground: 0 0% 100%;
+    --border: 214 14% 84%;
+    --input: 214 14% 84%;
+    --ring: 168 68% 28%;
+    --radius: 0.625rem;
+  }
+
+  /* ── Obsidian (dark) ─────────────────────────────────────────── */
+  .theme-obsidian {
+    --background: 218 24% 7%;
+    --foreground: 210 16% 93%;
+    --card: 218 22% 10%;
+    --card-foreground: 210 16% 93%;
+    --popover: 218 22% 11%;
+    --popover-foreground: 210 16% 93%;
+    --primary: 168 52% 44%;
+    --primary-foreground: 218 24% 7%;
+    --secondary: 218 18% 15%;
+    --secondary-foreground: 210 14% 72%;
+    --muted: 218 18% 15%;
+    --muted-foreground: 215 10% 52%;
+    --accent: 218 16% 18%;
+    --accent-foreground: 168 52% 44%;
+    --destructive: 4 72% 52%;
+    --destructive-foreground: 0 0% 100%;
+    --credit: 152 42% 48%;
+    --credit-foreground: 218 24% 7%;
+    --debt: 4 62% 58%;
+    --debt-foreground: 0 0% 100%;
+    --border: 218 14% 18%;
+    --input: 218 14% 18%;
+    --ring: 168 52% 44%;
+  }
+
+  /* ── Mist (cool light) ───────────────────────────────────────── */
+  .theme-mist {
+    --background: 200 26% 95%;
+    --foreground: 205 28% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 205 28% 12%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 205 28% 12%;
+    --primary: 192 78% 36%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 200 20% 89%;
+    --secondary-foreground: 205 22% 30%;
+    --muted: 200 20% 89%;
+    --muted-foreground: 200 10% 50%;
+    --accent: 192 60% 91%;
+    --accent-foreground: 192 78% 30%;
+    --destructive: 4 72% 52%;
+    --destructive-foreground: 0 0% 100%;
+    --credit: 160 45% 36%;
+    --credit-foreground: 0 0% 100%;
+    --debt: 4 65% 52%;
+    --debt-foreground: 0 0% 100%;
+    --border: 200 16% 83%;
+    --input: 200 16% 83%;
+    --ring: 192 78% 36%;
+  }
+
+  /* ── Aurora (violet light) ───────────────────────────────────── */
+  .theme-aurora {
+    --background: 258 22% 95%;
+    --foreground: 262 28% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 262 28% 12%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 262 28% 12%;
+    --primary: 258 58% 48%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 258 16% 89%;
+    --secondary-foreground: 262 20% 30%;
+    --muted: 258 16% 89%;
+    --muted-foreground: 258 10% 50%;
+    --accent: 258 50% 92%;
+    --accent-foreground: 258 58% 42%;
+    --destructive: 4 72% 52%;
+    --destructive-foreground: 0 0% 100%;
+    --credit: 152 48% 34%;
+    --credit-foreground: 0 0% 100%;
+    --debt: 4 65% 52%;
+    --debt-foreground: 0 0% 100%;
+    --border: 258 14% 84%;
+    --input: 258 14% 84%;
+    --ring: 258 58% 48%;
+  }
+
+  /* ── Slate (dark neutral) ────────────────────────────────────── */
+  .theme-slate {
+    --background: 215 22% 8%;
+    --foreground: 215 14% 91%;
+    --card: 215 20% 11%;
+    --card-foreground: 215 14% 91%;
+    --popover: 215 20% 12%;
+    --popover-foreground: 215 14% 91%;
+    --primary: 215 55% 58%;
+    --primary-foreground: 215 22% 8%;
+    --secondary: 215 14% 16%;
+    --secondary-foreground: 215 14% 68%;
+    --muted: 215 14% 16%;
+    --muted-foreground: 215 10% 52%;
+    --accent: 215 14% 20%;
+    --accent-foreground: 215 55% 58%;
+    --destructive: 4 72% 52%;
+    --destructive-foreground: 0 0% 100%;
+    --credit: 152 42% 48%;
+    --credit-foreground: 215 22% 8%;
+    --debt: 4 62% 58%;
+    --debt-foreground: 0 0% 100%;
+    --border: 215 12% 19%;
+    --input: 215 12% 19%;
+    --ring: 215 55% 58%;
+  }
+
+  /* ── Arctic (icy light) ──────────────────────────────────────── */
+  .theme-arctic {
+    --background: 196 32% 95%;
+    --foreground: 200 28% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 200 28% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 200 28% 11%;
+    --primary: 196 72% 38%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 196 22% 88%;
+    --secondary-foreground: 200 22% 28%;
+    --muted: 196 22% 88%;
+    --muted-foreground: 196 10% 48%;
+    --accent: 196 55% 90%;
+    --accent-foreground: 196 72% 32%;
+    --destructive: 4 72% 52%;
+    --destructive-foreground: 0 0% 100%;
+    --credit: 160 45% 36%;
+    --credit-foreground: 0 0% 100%;
+    --debt: 4 65% 52%;
+    --debt-foreground: 0 0% 100%;
+    --border: 196 18% 82%;
+    --input: 196 18% 82%;
+    --ring: 196 72% 38%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border box-border;
+  }
+
+  html {
+    font-size: 15px;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: "DM Sans", system-ui, sans-serif;
+    font-feature-settings: "kern", "liga";
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Bricolage Grotesque", Georgia, serif;
+    letter-spacing: -0.02em;
+    font-weight: 600;
+  }
+}
+
+@layer components {
+  /* ── Surfaces (replaces glass) ───────────────────────────────── */
+  .surface {
+    @apply bg-card border border-border;
+    box-shadow: 0 1px 2px hsl(var(--foreground) / 0.04);
+  }
+
+  .surface-elevated {
+    @apply bg-card border border-border;
+    box-shadow:
+      0 1px 0 hsl(var(--foreground) / 0.02) inset,
+      0 8px 32px -8px hsl(var(--foreground) / 0.1);
+  }
+
+  /* Legacy aliases — keep components working */
+  .glass {
+    @apply surface;
+  }
+
+  .glass-card {
+    @apply surface-elevated;
+  }
+
+  /* ── Receipt ticket signature ────────────────────────────────── */
+  .receipt-ticket {
+    @apply relative rounded-lg border border-border bg-card;
+    box-shadow: 0 4px 20px -6px hsl(var(--foreground) / 0.12);
+  }
+
+  .receipt-ticket::before,
+  .receipt-ticket::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 6px;
+    background: radial-gradient(circle at 6px 50%, transparent 5px, hsl(var(--card)) 5px);
+    background-size: 12px 6px;
+    background-repeat: repeat-x;
+  }
+
+  .receipt-ticket::before {
+    top: -3px;
+  }
+
+  .receipt-ticket::after {
+    bottom: -3px;
+    transform: rotate(180deg);
+  }
+
+  /* ── Ledger ruling lines ─────────────────────────────────────── */
+  .ledger-bg {
+    background-image: repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 31px,
+      hsl(var(--border) / 0.45) 31px,
+      hsl(var(--border) / 0.45) 32px
+    );
+  }
+
+  .ledger-bg-dark {
+    background-image: repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 31px,
+      hsl(0 0% 100% / 0.06) 31px,
+      hsl(0 0% 100% / 0.06) 32px
+    );
+  }
+
+  /* ── Form inputs ─────────────────────────────────────────────── */
+  .input-field {
+    @apply w-full h-11 px-3.5 rounded-lg bg-card border border-input text-sm outline-none transition-colors;
+    @apply placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/15;
+  }
+}
+
+@layer utilities {
+  .font-mono, code, pre, .numeric {
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar { display: none; }
+
+  .grain::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)' opacity='0.025'/%3E%3C/svg%3E");
+    background-size: 200px 200px;
+    border-radius: inherit;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .grain > * {
+    position: relative;
+    z-index: 1;
+  }
+}
+
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--border));
+  border-radius: 100px;
+}
+::-webkit-scrollbar-thumb:hover { background: hsl(var(--muted-foreground)); }
+
+:focus-visible {
+  outline: 2px solid hsl(var(--ring));
+  outline-offset: 2px;
+}
+
+::selection {
+  background: hsl(var(--primary) / 0.18);
+  color: hsl(var(--foreground));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
