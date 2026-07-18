@@ -11,7 +11,6 @@ import {
   ChevronRight,
   Activity,
   Wallet,
-  Info,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { Avatar } from "@/components/ui/Avatar";
@@ -30,7 +29,6 @@ const navItems = [
 
 const bottomItems = [
   { to: "/settings", icon: Settings, label: "Settings" },
-  { to: "/about", icon: Info, label: "About" },
 ];
 
 interface SidebarProps {
@@ -88,15 +86,16 @@ export function Sidebar({ collapsed, onToggle }: SidebarProps) {
         </div>
       </div>
 
+      {/* Collapse toggle */}
       <button
         onClick={onToggle}
-        className="absolute -right-3 top-[4.5rem] z-50 w-6 h-6 rounded-full surface border border-border flex items-center justify-center hover:bg-muted transition-colors"
+        className="absolute -right-3.5 top-[4.5rem] z-[100] w-7 h-7 rounded-full glass-card flex items-center justify-center shadow-lg hover:scale-110 hover:shadow-xl transition-all duration-200 group"
         aria-label={collapsed ? "Expand sidebar" : "Collapse sidebar"}
       >
         {collapsed ? (
-          <ChevronRight className="w-3 h-3 text-muted-foreground" />
+          <ChevronRight className="w-3.5 h-3.5 text-muted-foreground group-hover:text-primary transition-colors" />
         ) : (
-          <ChevronLeft className="w-3 h-3 text-muted-foreground" />
+          <ChevronLeft className="w-3.5 h-3.5 text-muted-foreground group-hover:text-primary transition-colors" />
         )}
       </button>
     </motion.aside>

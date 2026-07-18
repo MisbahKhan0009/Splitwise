@@ -15,7 +15,6 @@ const routeTitles: Record<string, string> = {
   "/notifications": "Notifications",
   "/profile": "Profile",
   "/settings": "Settings",
-  "/about": "About",
 };
 
 interface TopBarProps {
